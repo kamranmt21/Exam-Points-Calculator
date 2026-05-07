@@ -17,7 +17,7 @@ while True:
         f = float(x) if x != "" else 0
         s = (f*20)/TotalPoint
         print("Points in base of 20 is : " +
-              colorama.Fore.GREEN + str(s) + 
+              colorama.Fore.GREEN + f"{s:.2f}" + 
               f"{colorama.Fore.RED + ' (number out of range.)' if f > TotalPoint else ''}"
              )
         print("")
